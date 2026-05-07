@@ -1,0 +1,57 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen layout */
+body {
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* Center container */
+.container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  background: #1a1a1a;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(128, 0, 255, 0.2);
+}
+
+/* Title */
+.title {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #a855f7;
+}
+
+/* File input */
+input[type="file"] {
+  margin-bottom: 20px;
+}
+
+/* Button */
+button {
+  background: #9333ea;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #7e22ce;
+}
